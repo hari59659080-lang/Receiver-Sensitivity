@@ -30,6 +30,8 @@ Receiver specifications:
 > Example: If ID ends with **43**, then ST = 4.3 × 10⁻²² A²/Hz.  
 
 Using the formulas above, calculate the receiver sensitivity.
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-10 at 7 56 24 AM" src="https://github.com/user-attachments/assets/53cdba62-8d60-4ab5-bdb5-73d383fd9cbd" />
+
 
 ---
 
@@ -58,6 +60,10 @@ Steps:
 2. Set attenuator to **20 dB**.  
 3. Run the simulation.  
 4. Adjust attenuator until **Q factor = 6.00 ± 0.05**.  
+
+<img width="1600" height="785" alt="image" src="https://github.com/user-attachments/assets/59570a5c-928c-49f5-ab71-674ee384962c" />
+
+<img width="1600" height="780" alt="image" src="https://github.com/user-attachments/assets/9f8b485b-33a6-42b5-82f7-835246d8d893" />
 
 ---
 
